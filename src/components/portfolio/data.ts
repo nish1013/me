@@ -28,6 +28,15 @@ export const PORTFOLIO: PortfolioModel[] = [
     icon: '📡',
   },
   {
+    title: 'TaxDiff',
+    hint: 'What changed in HMRC manuals this week',
+    uri: 'https://taxdiff.satharasinghe.com/',
+    features: ['AI tags', 'Daily check', 'No sign-up'],
+    languages: ['Python'],
+    tech: ['Django', 'htmx', 'LLM', 'Railway'],
+    icon: '🧾',
+  },
+  {
     title: 'EICR Code Check',
     hint: 'Checks the codes on your EICR against the guide',
     uri: 'https://eicr.satharasinghe.com/',
